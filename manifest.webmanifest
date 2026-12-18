@@ -4,8 +4,8 @@
   "description": "Colonial-First Off-Market House Hunt & Drive-By Mobile App",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#080B12",
-  "theme_color": "#080B12",
+  "background_color": "#F3F2EE",
+  "theme_color": "#111827",
   "icons": [
     {
       "src": "./icon-192.png",
